@@ -1,32 +1,30 @@
 🩸 BloodCord
-Seja bem-vindo ao BloodCord!
-
-O BloodCord é um projeto criado com o objetivo de oferecer uma experiência personalizada, moderna e aprimorada para usuários do Discord.
-
-Inspirado em projetos como o Equicord, o BloodCord busca trazer personalização, novos recursos e melhorias para tornar sua experiência ainda melhor.
-
-Funcionalidades
-Personalização da interface.
-Recursos adicionais e melhorias.
-Suporte a plugins e customizações.
-Desenvolvimento contínuo.
-Identidade visual exclusiva do BloodCord.
-Sobre o projeto
-
-O BloodCord é um projeto independente, desenvolvido com dedicação e foco na personalização e melhoria da experiência no Discord.
-
-Nosso objetivo é construir algo único, trazendo novas funcionalidades, melhorias e atualizações constantes.
-
-Estado do projeto
-
-Atualmente em desenvolvimento.
-
-Novidades e atualizações serão disponibilizadas conforme o desenvolvimento avançar.
 
 <p align="center">
-<strong>BloodCord — Personalize sua experiência no Discord.</strong>
+Uma nova experiência para o Discord.
 </p>
 
 <p align="center">
-Desenvolvido pela equipe BloodCord.
+Projeto independente focado em personalização, desempenho e inovação.
+</p>
+
+Sobre
+
+O BloodCord é um projeto inspirado no Equicord, desenvolvido com a proposta de aprimorar e personalizar a experiência de utilização do Discord.
+
+Buscamos oferecer uma plataforma com identidade própria, recursos adicionais e possibilidades de personalização.
+
+Objetivos
+Aprimorar a experiência de utilização.
+Expandir as possibilidades de personalização.
+Desenvolver novos recursos e funcionalidades.
+Manter um projeto em constante evolução.
+Desenvolvimento
+
+O BloodCord está atualmente em desenvolvimento. Novas funcionalidades, melhorias e atualizações serão apresentadas ao longo do projeto.
+
+<p align="center">
+<strong>BloodCord</strong>
+<br/>
+<sub>Desenvolvido com dedicação.</sub>
 </p>
