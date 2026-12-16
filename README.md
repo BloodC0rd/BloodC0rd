@@ -1,16 +1,28 @@
-## Hi there 👋
+# 🩸 BloodCord
+Welcome to BloodCord!
 
-<!--
-**BloodC0rd/BloodC0rd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Seja bem-vindo ao BloodCord, um projeto criado com o objetivo de oferecer uma experiência personalizada, moderna e aprimorada para usuários do Discord.
 
-Here are some ideas to get you started:
+Inspirado em projetos como o Equicord, o BloodCord busca trazer personalização, recursos adicionais e melhorias para tornar sua experiência ainda melhor.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✨ Features
+🎨 Personalização da interface.
+⚡ Recursos adicionais e melhorias.
+🧩 Suporte a plugins e customizações.
+🔧 Desenvolvimento contínuo.
+🩸 Identidade visual exclusiva do BloodCord.
+📌 About the Project
+
+O BloodCord é um projeto independente, desenvolvido pela comunidade e para a comunidade.
+
+Nosso objetivo é construir algo único, sempre buscando melhorias, novas funcionalidades e uma experiência cada vez melhor.
+
+🚧 Project Status
+
+Currently in development.
+
+Novidades e atualizações serão disponibilizadas conforme o desenvolvimento avançar.
+
+🩸 <strong>BloodCord</strong> — Customize your Discord experience.
+
+Made with ❤️ by the BloodCord Team.
