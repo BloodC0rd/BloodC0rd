@@ -1,4 +1,4 @@
-# 🩸 BloodCord
+🩸 BloodCord
 Welcome to BloodCord!
 
 Seja bem-vindo ao BloodCord, um projeto criado com o objetivo de oferecer uma experiência personalizada, moderna e aprimorada para usuários do Discord.
@@ -23,6 +23,10 @@ Currently in development.
 
 Novidades e atualizações serão disponibilizadas conforme o desenvolvimento avançar.
 
+<p align="center">
 🩸 <strong>BloodCord</strong> — Customize your Discord experience.
+</p>
 
+<p align="center">
 Made with ❤️ by the BloodCord Team.
+</p>
